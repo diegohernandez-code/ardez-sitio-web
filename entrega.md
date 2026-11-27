@@ -58,3 +58,5 @@ Las revisiones y correcciones se documentaron en los archivos del repositorio de
 ## 9. Estado de entrega
 
 El sitio se encuentra publicado y disponible para consulta. El repositorio contiene la documentación del contexto del negocio, las especificaciones del proyecto, la auditoría y este documento de entrega.
+
+**Versión:** Final aprobada
